@@ -9,7 +9,7 @@ import { useForm, usePage } from '@inertiajs/vue3';
 import { css } from '@style/css';
 import { vstack } from '@style/patterns';
 
-const page = usePage();
+const page = usePage<{ errors: { login?: string } }>();
 const form = useForm({
   username: '',
   password: '',
